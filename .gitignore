@@ -1,0 +1,40 @@
+# Archivos de documentación y diagramas
+Diagrama_Casos_Uso_Simplificado.md
+Diagrama_Clases_Completo.md
+Diagrama_Clases_Corregido.md
+Diagrama_Clases_Corregido.md
+diagrama_clases.drawio
+.$diagrama_clases.drawio.bkp
+Documentacion_Sistema_Gas.md
+
+# Node.js
+backend/node_modules/
+backend/.env
+
+# Flutter / Dart
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/pubspec.lock
+
+# Android
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/app/debug/
+mobile/android/app/release/
+mobile/android/key.properties
+
+# iOS
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/ios/Flutter/App.framework
+mobile/ios/Flutter/Flutter.framework
+mobile/ios/Flutter/Flutter.podspec
+mobile/ios/Runner/GeneratedPluginRegistrant.*
+
+# Misc
+*.log
+.DS_Store
+Thumbs.db
